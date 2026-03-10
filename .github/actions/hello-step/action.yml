@@ -1,0 +1,12 @@
+name: 'Hello Step'
+description: 'A simple sub-action that prints a greeting'
+inputs:
+  name:
+    description: 'Name to greet'
+    required: false
+    default: 'World'
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: echo "Hello from sub-action, ${{ inputs.name }}!"
